@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos para la defensa</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h2>VENDEDORES</h2>
+    <section id="vendedorForm" hidden>
+        <h3 style="width: 250px;">Vendedor de <span id="vendedorForm_lblTipo"></span></h3>
+        <label>Codigo:
+            <input type="string" id="vendedorForm_inCodigo"></input>
+        </label>
+        <label>Ventas:
+            <input type="number" id="vendedorForm_inVentas"></input>
+        </label>
+        <label>Clientes:
+            <input type="number" id="vendedorForm_inClientes"></input>
+        </label>
+        <label hidden id="vendedorForm_divInSueldo">Sueldo:
+            <input type="number" id="vendedorForm_inSueldo"></input>
+        </label>
+        <label hidden id="vendedorForm_divInAnualidad">Anualidad:
+            <input type="number" id="vendedorForm_inAnualidad"></input>
+        </label>
+        <div>
+            <button id="vendedorForm_btAceptarNovato" hidden>Aceptar</button>
+            <button id="vendedorForm_btAceptarExperto" hidden>Aceptar</button>
+            <button id="vendedorForm_btCancelar">Cancelar</button>
+        </div>
+    </section>
+    <section id="mainForm">
+        <h3>Vendedores procesados</h3>
+        <table>
+            <thead>
+                <th>Codigo</th>
+                <th>Ventas</th>
+                <th>Clientes</th>
+                <th>Sueldo</th>
+                <th>Anualidad</th>
+                <th>Mensualidad</th>
+                <th>Rendimiento</th>
+                <th>Bono</th>
+                <th>Pago Mensual</th>
+            </thead>
+            <tbody id="mainForm_dataVendedor"></tbody>
+        </table>
+        <div class="divBotones">
+            <button id="mainForm_btAgregarNovato">+Vendedor Novato</button>
+            <button id="mainForm_btAgregarExperto">+Vendedor Experto</button>
+        </div>
+        <h3>Info de la compañia</h3>
+        <div class="divSalida">
+            <label>Promedio de Expertos:
+                <span id="mainForm_lblPromedioExpertos"></span>
+            </label>
+        </div>
+    </section>
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+</body>
+
+</html>
